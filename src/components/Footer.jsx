@@ -4,8 +4,8 @@ export default function Footer() {
       <h2 className="section-title">About and contact</h2>
       <p>
         Software developer and post-secondary instructor. I build tools
-        that solve real problems and I adapt to what each client or learner
-        needs.
+        that solve real problems and I help learners achive their goals. I am currently seeking new opportunities to contribute to a team and grow as a developer.
+        
       </p>
       <div className="contact-row">
         <a href="https://github.com/JKells99" target="_blank" rel="noopener noreferrer" className="contact-item">

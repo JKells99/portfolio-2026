@@ -9,7 +9,7 @@ export default function Teaching() {
       </p>
       <ul className="teaching-list">
         <li>Post-secondary instructor</li>
-        <li>Focus of backend development and software architecture studies.</li>
+        <li>Focus of backend development, software architecture, devops and cloud computing.</li>
       </ul>
     </section>
   );

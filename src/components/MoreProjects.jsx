@@ -12,7 +12,8 @@ export default function MoreProjects() {
           </div>
           <p>
             A Node.js API for logging and tracking sleep data, helping users
-            build better rest habits over time.
+            build better rest habits. Captures night and morning
+            entries to map mood, anxiety and sleep quality.
           </p>
           <a href="https://github.com/JKells99/sleeploggerapi" target="_blank" rel="noopener noreferrer">View code</a>
         </div>

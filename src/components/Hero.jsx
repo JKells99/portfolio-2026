@@ -5,7 +5,7 @@ export default function Hero() {
     <header className="hero">
       <div className="hero-content">
         <div className="hero-text">
-          <h1>I build software and teach people how it works.</h1>
+          <h1>I build it. Then I teach it.</h1>
           <p>
             Software developer and post-secondary instructor who adapts to what
             clients and learners need, then walks them through every step.
