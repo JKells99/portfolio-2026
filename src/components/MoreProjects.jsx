@@ -5,6 +5,11 @@ export default function MoreProjects() {
       <div className="project-grid">
         <div className="project-card">
           <h3>Sleep Logger API</h3>
+          <div className="tech-badges">
+            <span className="badge">Node.js</span>
+            <span className="badge">Express</span>
+            <span className="badge">JavaScript</span>
+          </div>
           <p>
             A Node.js API for logging and tracking sleep data, helping users
             build better rest habits over time.
@@ -13,6 +18,11 @@ export default function MoreProjects() {
         </div>
         <div className="project-card">
           <h3>Chat App API</h3>
+          <div className="tech-badges">
+            <span className="badge">Node.js</span>
+            <span className="badge">Express</span>
+            <span className="badge">WebSockets</span>
+          </div>
           <p>
             A real-time chat backend built with Node.js, Express and WebSockets.
             Includes a data access layer, user routes and authenticated

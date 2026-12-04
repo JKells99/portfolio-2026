@@ -31,6 +31,25 @@
   padding: 64px 0 56px;
 }
 
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-border);
+  flex-shrink: 0;
+}
+
 .hero h1 {
   margin: 0 0 20px;
   max-width: 18ch;
@@ -106,8 +125,44 @@
   max-width: 65ch;
 }
 
+/* Tech Badges */
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 100px;
+  background: var(--color-badge-bg);
+  color: var(--color-badge-text);
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  transition: border-color 0.2s;
+}
+
+.theme-toggle:hover {
+  border-color: var(--color-accent);
+}
+
 .code-block {
   border: 1px solid var(--color-border);
+  background: var(--color-surface);
   padding: 20px 0;
   font-family: var(--font-mono);
   font-size: 14px;
@@ -214,9 +269,27 @@
   max-width: 65ch;
 }
 
-.footer .contact-links {
-  margin: 0;
-  line-height: 2;
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.contact-item:hover {
+  border-color: var(--color-accent);
+  background: var(--color-badge-bg);
 }
 
 /* Mobile */
@@ -252,5 +325,24 @@
 
   .code-block {
     font-size: 13px;
+  }
+
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .hero-photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero h1 {
+    max-width: none;
+  }
+
+  .hero-actions {
+    justify-content: center;
   }
 }

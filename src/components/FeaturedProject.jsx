@@ -37,6 +37,13 @@ export default function FeaturedProject() {
       <div className="featured">
         <div className="featured-main">
           <h2>CBT Companion API</h2>
+          <div className="tech-badges">
+            <span className="badge">Java</span>
+            <span className="badge">Spring Boot</span>
+            <span className="badge">JWT</span>
+            <span className="badge">JPA / Hibernate</span>
+            <span className="badge">Maven</span>
+          </div>
           <p>
             A Spring Boot REST API for a Cognitive Behavioral Therapy companion
             app. Covers thought records, emotion tracking, cognitive distortions

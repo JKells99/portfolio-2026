@@ -1,3 +1,5 @@
+import ThemeToggle from './ThemeToggle';
+
 export default function Navbar() {
   return (
     <nav className="nav">
@@ -6,6 +8,7 @@ export default function Navbar() {
         <a href="#projects">Projects</a>
         <a href="#teaching">Teaching</a>
         <a href="#about">About &amp; Contact</a>
+        <ThemeToggle />
       </div>
     </nav>
   );

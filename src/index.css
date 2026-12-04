@@ -1,16 +1,34 @@
 @import url('https://fonts.googleapis.com/css2?family=Literata:wght@400;600&family=Atkinson+Hyperlegible+Next:wght@400;700&family=JetBrains+Mono&display=swap');
 
-:root {
+:root,
+[data-theme="light"] {
   --color-accent: #17734A;
   --color-accent-hover: #0E5033;
   --color-text: #18212F;
+  --color-text-muted: #555D6B;
   --color-bg: #FFFFFF;
+  --color-surface: #F5F6F8;
   --color-border: #D5DAE0;
   --color-highlight: #FFE66D;
+  --color-badge-bg: rgba(23, 115, 74, 0.1);
+  --color-badge-text: #17734A;
   --font-serif: 'Literata', serif;
   --font-sans: 'Atkinson Hyperlegible Next', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
   --max-width: 1120px;
+}
+
+[data-theme="dark"] {
+  --color-accent: #3DBA78;
+  --color-accent-hover: #5DD99A;
+  --color-text: #D1D5DB;
+  --color-text-muted: #9CA3AF;
+  --color-bg: #111318;
+  --color-surface: #1A1D24;
+  --color-border: #2D3039;
+  --color-highlight: #3D3A1F;
+  --color-badge-bg: rgba(61, 186, 120, 0.15);
+  --color-badge-text: #3DBA78;
 }
 
 *, *::before, *::after {
@@ -24,6 +42,7 @@ body {
   line-height: 1.55;
   color: var(--color-text);
   background: var(--color-bg);
+  transition: background 0.3s, color 0.3s;
 }
 
 a {
