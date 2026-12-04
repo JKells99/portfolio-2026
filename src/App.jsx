@@ -1,0 +1,20 @@
+import './App.css';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import FeaturedProject from './components/FeaturedProject';
+import MoreProjects from './components/MoreProjects';
+import Teaching from './components/Teaching';
+import Footer from './components/Footer';
+
+export default function App() {
+  return (
+    <div className="container">
+      <Navbar />
+      <Hero />
+      <FeaturedProject />
+      <MoreProjects />
+      <Teaching />
+      <Footer />
+    </div>
+  );
+}
