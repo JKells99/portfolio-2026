@@ -5,10 +5,10 @@ export default function Hero() {
     <header className="hero">
       <div className="hero-content">
         <div className="hero-text">
-          <h1>I build it. Then I teach it.</h1>
+          <h1>I build software solutions, and I teach people how to do it too.</h1>
           <p>
-            Software developer and post-secondary instructor who adapts to what
-            clients and learners need, then walks them through every step.
+            I'm a software developer and post-secondary professional who adapts to what
+            clients and learners need. Then I guide them to success with a focus on quality, efficiency, and collaboration.
           </p>
           <div className="hero-actions">
             <a href="#projects" className="btn-primary">
