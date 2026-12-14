@@ -6,13 +6,26 @@
 
 /* Nav */
 .nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-bg);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  padding: 20px 0;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 24px;
   border-bottom: 1px solid var(--color-border);
+  transition: background 0.3s, backdrop-filter 0.3s;
+}
+
+.nav-scrolled {
+  background: color-mix(in srgb, var(--color-bg) 75%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .nav-links {
@@ -101,6 +114,17 @@
   object-fit: cover;
   border: 3px solid var(--color-border);
   flex-shrink: 0;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.coding-cat {
+  width: 40px;
+  height: 40px;
 }
 
 .hero h1 {
@@ -384,6 +408,11 @@
     flex-direction: column-reverse;
     text-align: center;
     gap: 24px;
+  }
+
+  .coding-cat {
+    width: 36px;
+    height: 36px;
   }
 
   .hero-photo {

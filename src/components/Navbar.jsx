@@ -1,12 +1,22 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import ThemeToggle from './ThemeToggle';
+import CodingCat from './CodingCat';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    window.addEventListener('scroll', onScroll);
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   return (
-    <nav className="nav">
-      <strong>Jordan</strong>
+    <nav className={`nav${scrolled ? ' nav-scrolled' : ''}`}>
+      <a href="#" className="nav-logo" aria-label="Home">
+        <CodingCat />
+      </a>
       <button
         className="hamburger"
         onClick={() => setOpen(!open)}
